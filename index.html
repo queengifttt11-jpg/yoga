@@ -1,0 +1,1134 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy 7th Anniversary Sayangg 💗</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --pink: #f8c9d9;
+  --pink-dark: #c87599;
+  --pink-light: #fff7fb;
+  --text: #704b5d;
+  --border: #f3c3d5;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #f6d9e5;
+  font-family: 'Fredoka', sans-serif;
+  color: var(--text);
+  overflow-x: hidden;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background:
+    linear-gradient(
+      rgba(255, 239, 248, .72),
+      rgba(255, 239, 248, .72)
+    ),
+    url("background.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.phone {
+  width: 100%;
+  max-width: 360px;
+  min-height: 500px;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  overflow: hidden;
+  position: relative;
+  box-shadow: none;
+}
+
+/* ================= HALAMAN ================= */
+
+.page {
+  display: none;
+  width: 100%;
+  min-height: 500px;
+  padding: 14px 18px;
+  text-align: center;
+  position: relative;
+  animation: fade .45s ease;
+}
+
+.page.active {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+
+/* PAGE PASSWORD */
+
+#page1 {
+  background: rgba(255, 247, 251, .94);
+  border: 3px solid var(--border);
+  border-radius: 28px;
+  height: 500px;
+  min-height: 500px;
+  box-shadow: 0 15px 45px rgba(170, 90, 120, .15);
+}
+
+/* PAGE TRANSPARAN */
+
+#page2,
+#page3,
+#page4,
+#page5,
+#page6,
+#page7,
+#page8 {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* ANIMASI PAGE */
+
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ================= BACKGROUND ================= */
+
+.bg {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  opacity: .7;
+}
+
+.bg span {
+  position: absolute;
+  color: #f4c5d8;
+  font-size: 24px;
+  animation: float 5s ease-in-out infinite;
+}
+
+.bg span:nth-child(1) {
+  top: 8%;
+  left: 8%;
+}
+
+.bg span:nth-child(2) {
+  top: 20%;
+  right: 8%;
+  animation-delay: 1s;
+}
+
+.bg span:nth-child(3) {
+  top: 45%;
+  left: 5%;
+  animation-delay: 2s;
+}
+
+.bg span:nth-child(4) {
+  top: 60%;
+  right: 5%;
+  animation-delay: .5s;
+}
+
+.bg span:nth-child(5) {
+  bottom: 10%;
+  left: 12%;
+  animation-delay: 1.5s;
+}
+
+.bg span:nth-child(6) {
+  bottom: 18%;
+  right: 15%;
+  animation-delay: 2.5s;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0) rotate(-5deg);
+  }
+
+  50% {
+    transform: translateY(-12px) rotate(5deg);
+  }
+}
+
+/* ================= TEKS ================= */
+
+h1, h2, h3, p {
+  margin-top: 0;
+}
+
+h1 {
+  font-size: 26px;
+  line-height: 1.15;
+  color: var(--pink-dark);
+  margin-bottom: 8px;
+}
+
+h2 {
+  font-size: 22px;
+  line-height: 1.25;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 15px;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+.small {
+  font-size: 13px;
+  opacity: .75;
+}
+
+/* ================= FOTO ================= */
+
+.photo {
+  width: 100%;
+  height: 125px;
+  object-fit: cover;
+  border-radius: 18px;
+  border: 4px solid white;
+  box-shadow: 0 8px 20px rgba(190, 110, 140, .12);
+  margin-bottom: 10px;
+}
+
+.character {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+  margin: 10px auto;
+  display: block;
+}
+
+/* ================= BUTTON ================= */
+
+.btn {
+  background: #f8c5d8;
+  color: #9b5d79;
+  border: 2px solid #efb3ca;
+  border-radius: 30px;
+  padding: 10px 20px;
+  font-family: 'Fredoka', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  box-shadow: 0 5px 12px rgba(190, 110, 140, .1);
+  transition: .2s;
+  margin: 4px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  background: #f4b7ce;
+}
+
+.btn:active {
+  transform: scale(.96);
+}
+
+.btn.white {
+  background: white;
+  border-color: #f3d1df;
+}
+
+/* ================= PASSWORD ================= */
+
+.password-title {
+  margin-top: 2px;
+}
+
+.password-title h1 {
+  font-size: 23px;
+  line-height: 1.15;
+  margin-bottom: 6px;
+}
+
+.password-title p {
+  font-size: 14px;
+  line-height: 1.4;
+  margin-bottom: 8px;
+}
+
+.pass-display {
+  font-size: 19px;
+  letter-spacing: 6px;
+  color: #d07c9e;
+  height: 25px;
+  margin: 4px 0 12px;
+}
+
+/* ================= KEYPAD ================= */
+
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  max-width: 300px;
+  margin: auto;
+}
+
+.key {
+  height: 43px;
+  border-radius: 13px;
+  background: #fff;
+  border: 2px solid #f4d5e1;
+  color: #9a637b;
+  font-family: 'Fredoka', sans-serif;
+  font-size: 18px;
+  box-shadow: 0 4px 8px rgba(180, 100, 130, .05);
+  transition: .15s;
+  cursor: pointer;
+}
+
+.key:hover {
+  background: #fff0f6;
+}
+
+.key:active {
+  transform: scale(.94);
+  background: #f8d4e2;
+}
+
+.hint {
+  margin-top: 12px;
+  font-size: 13px;
+  color: #bd7c99;
+}
+
+/* ================= OPTIONS ================= */
+
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 14px;
+}
+
+.options .btn {
+  font-size: 13px;
+  padding: 10px 14px;
+}
+
+/* ================= MESSAGE ================= */
+
+.message-box {
+  background: rgba(255, 255, 255, .72);
+  border: 2px solid #f4d2df;
+  border-radius: 22px;
+  padding: 18px 16px;
+  text-align: left;
+  box-shadow: 0 8px 20px rgba(180, 100, 130, .06);
+  margin-top: 12px;
+  max-height: 310px;
+  overflow-y: auto;
+}
+
+.message-box p {
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 14px;
+}
+
+.message-box p:last-child {
+  margin-bottom: 0;
+}
+
+/* ================= LOVE BERTERBANGAN ================= */
+
+.heart {
+  position: fixed;
+  bottom: -40px;
+  left: 0;
+  font-size: 20px;
+  pointer-events: none;
+  z-index: 999;
+  animation: loveFloat 5s ease-in forwards;
+  filter: drop-shadow(0 3px 5px rgba(220, 120, 160, .15));
+}
+
+@keyframes loveFloat {
+  0% {
+    transform: translateY(0) translateX(0) rotate(0deg) scale(.5);
+    opacity: 0;
+  }
+
+  15% {
+    opacity: 1;
+    transform: translateY(-80px) translateX(5px) rotate(-10deg) scale(1);
+  }
+
+  40% {
+    transform: translateY(-280px) translateX(-25px) rotate(15deg) scale(1.1);
+  }
+
+  70% {
+    transform: translateY(-500px) translateX(25px) rotate(-15deg) scale(.9);
+    opacity: .9;
+  }
+
+  100% {
+    transform: translateY(-850px) translateX(-10px) rotate(25deg) scale(.7);
+    opacity: 0;
+  }
+}
+
+/* ================= MUSIK ================= */
+
+.music-btn {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: #e89bb9;
+  color: white;
+  font-size: 25px;
+  z-index: 9999;
+  box-shadow: 0 5px 20px rgba(200, 100, 140, .25);
+  display: none;
+  cursor: pointer;
+  border: none;
+}
+
+.music-btn.show {
+  display: block;
+}
+
+.music-btn.playing {
+  animation: spin 3s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 500px) {
+  .app {
+    padding: 0;
+  }
+
+  .phone {
+    width: 100%;
+    max-width: 360px;
+    min-height: 500px;
+  }
+
+  #page1 {
+    height: 500px;
+    min-height: 500px;
+    border-radius: 28px;
+  }
+
+  #page2,
+  #page3,
+  #page4,
+  #page5,
+  #page6,
+  #page7,
+  #page8 {
+    min-height: 500px;
+    padding: 14px 18px;
+  }
+
+  .photo {
+    height: 125px;
+  }
+
+  h1 {
+    font-size: 23px;
+  }
+
+  .message-box {
+    padding: 18px 16px;
+  }
+}
+
+/* HP KECIL */
+
+@media (max-width: 380px) {
+  .phone {
+    max-width: 340px;
+  }
+
+  #page1 {
+    height: 500px;
+    min-height: 500px;
+  }
+
+  .page {
+    padding: 12px 14px;
+  }
+
+  .photo {
+    height: 115px;
+  }
+
+  .keypad {
+    gap: 7px;
+  }
+
+  .key {
+    height: 40px;
+    font-size: 17px;
+  }
+}
+
+/* FOTO ICON PASSWORD */
+
+#page1 .photo {
+  display: block;
+  width: 85px;
+  height: 85px;
+  object-fit: contain;
+  margin: 10px auto 12px;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  padding: 0 !important;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="app">
+<div class="phone">
+
+<!-- BACKGROUND HIASAN -->
+
+<div class="bg">
+  <span>♡</span>
+  <span>✦</span>
+  <span>♡</span>
+  <span>✧</span>
+  <span>♡</span>
+  <span>✦</span>
+</div>
+
+<!-- ================= PAGE 1 ================= -->
+<!-- PASSWORD -->
+
+<section class="page active" id="page1">
+<div class="content">
+
+  <div class="password-title">
+    <h1>ayooo sayang tebak<br>passwordnya! 💗</h1>
+    <p>kalo salah ayang aku gigit, hehe</p>
+  </div>
+
+  <img src="icon.webp" class="photo" alt="Icon">
+
+  <div class="pass-display" id="passDisplay">♡♡♡♡♡♡</div>
+
+  <div class="keypad">
+    <button class="key" onclick="pressKey('1')">1</button>
+    <button class="key" onclick="pressKey('2')">2</button>
+    <button class="key" onclick="pressKey('3')">3</button>
+
+    <button class="key" onclick="pressKey('4')">4</button>
+    <button class="key" onclick="pressKey('5')">5</button>
+    <button class="key" onclick="pressKey('6')">6</button>
+
+    <button class="key" onclick="pressKey('7')">7</button>
+    <button class="key" onclick="pressKey('8')">8</button>
+    <button class="key" onclick="pressKey('9')">9</button>
+
+    <button class="key" onclick="clearPassword()">⌫</button>
+    <button class="key" onclick="pressKey('0')">0</button>
+    <button class="key" onclick="checkPassword()">✓</button>
+  </div>
+
+  <p class="hint">hint : our special date xixi! 💗</p>
+
+</div>
+</section>
+
+<!-- ================= PAGE 2 ================= -->
+
+<section class="page" id="page2">
+<div class="content">
+
+  <img src="icon1.webp" class="character" alt="Karakter lucu">
+
+  <h1 style="color:#333;">cieeee udah bisa<br>dibuka! 💗</h1>
+
+  <button class="btn" onclick="startMusic(); nextPage(3);">
+    tap disinii &lt;3
+  </button>
+
+</div>
+</section>
+
+<!-- ================= PAGE 3 ================= -->
+
+<section class="page" id="page3">
+<div class="content">
+
+  <img src="icon2.webp" class="character" alt="Karakter lucu">
+
+  <h2>alooo sayang, udah siap belom sama kadonya?</h2>
+
+  <div class="options">
+
+    <button class="btn" onclick="nextPage(4)">
+      soOo excited!~ &gt;^&lt;
+    </button>
+
+    <button class="btn white" onclick="tease()">
+      belom siap hehe
+    </button>
+
+  </div>
+
+  <p class="small" id="teaseText"></p>
+
+</div>
+</section>
+
+<!-- ================= PAGE 4 ================= -->
+
+<section class="page" id="page4">
+<div class="content">
+
+  <img src="icon3.webp" class="character" alt="Karakter lucu">
+
+  <h2>yeayyy terima kasih<br>sudah menjawab!!!</h2>
+
+  <p>
+  last one i made something for u sayang, siap yaaa...
+  </p>
+
+  <button class="btn" onclick="nextPage(5)">
+    oteiii sayangg!
+  </button>
+
+</div>
+</section>
+
+<!-- ================= PAGE 5 ================= -->
+
+<section class="page" id="page5">
+<div class="content">
+
+  <img src="icon4.webp" class="character" alt="Karakter lucu">
+
+  <h1>happy 7th anniversary! 💗</h1>
+
+  <p>
+    tujuh tahun bersama, dan masih kamu
+    orang yang ingin aku pilih setiap harinya.
+  </p>
+
+  <p>i love you, more than words can say.</p>
+
+  <button class="btn" onclick="nextPage(6)">
+    next surprise ❤️
+  </button>
+
+</div>
+</section>
+
+<!-- ================= PAGE 6 ================= -->
+
+<section class="page" id="page6">
+<div class="content">
+
+  <h1 style="font-family:'Fredoka'; color:#c87599;">
+    Happy 7th<br>Anniversary!
+  </h1>
+
+  <div class="message-box">
+
+    <p>
+      <b>happy 7th anniversary, sayangku cintaku duniakuuu! 💗</b>
+    </p>
+
+    <p>
+      sayanggg, happy anniversary kita yang ke-7 tahun yaaa.
+      nggak kerasa banget kita udah sampai di titik ini.
+      tujuh tahun bukan waktu yang sebentar, banyak banget
+      cerita, kenangan, tawa, tangis, dan hal-hal yang udah
+      kita lewati bersama.
+    </p>
+
+    <p>
+      kalau diingat-ingat lagi, rasanya masih seperti kemarin
+      kita mulai mengenal satu sama lain. dari obrolan sederhana,
+      hal-hal random yang nggak penting, sampai akhirnya kamu
+      menjadi seseorang yang punya tempat spesial di hati aku.
+      ternyata perjalanan kita sudah sejauh ini ya, sayang.
+    </p>
+
+    <p>
+      aku sadar selama tujuh tahun ini hubungan kita nggak
+      selalu berjalan mulus. ada kalanya kita bahagia banget,
+      ada juga saat kita berbeda pendapat, salah paham,
+      saling ngambek, bahkan mungkin pernah merasa lelah.
+      tapi dari semua itu, aku belajar kalau hubungan bukan
+      cuma tentang bahagia, melainkan juga tentang bagaimana
+      kita tetap mau memahami dan memperjuangkan satu sama lain.
+    </p>
+
+    <p>
+      terima kasih ya sayang, sudah bertahan sejauh ini.
+      terima kasih sudah hadir dan menjadi bagian dari
+      perjalanan hidup aku. terima kasih untuk setiap perhatian,
+      waktu, kesabaran, kasih sayang, dan hal-hal kecil yang
+      mungkin terlihat sederhana tetapi selalu berarti buat aku.
+    </p>
+
+    <p>
+      aku juga mau minta maaf kalau selama ini masih banyak
+      sikap dan perkataan aku yang mungkin pernah bikin kamu
+      kecewa, sedih, atau merasa nggak dimengerti.
+      aku tahu aku bukan pasangan yang sempurna.
+      masih banyak hal yang harus aku perbaiki dan pelajari.
+      semoga ke depannya aku bisa menjadi seseorang yang
+      lebih baik untuk kamu.
+    </p>
+
+    <p>
+      sayang, aku nggak tahu perjalanan kita ke depannya
+      bakal seperti apa. mungkin masih ada banyak tantangan,
+      cerita baru, dan hal-hal yang harus kita hadapi.
+      tapi satu hal yang aku harapkan, semoga kita selalu
+      punya keinginan untuk saling menggenggam,
+      saling mendengarkan, dan saling memilih.
+    </p>
+
+    <p>
+      aku nggak menjanjikan kalau semuanya akan selalu
+      sempurna. tapi aku mau terus belajar mencintai kamu
+      dengan lebih baik, menghargai perasaan kamu,
+      menjaga kepercayaan, dan membuat hubungan ini
+      menjadi tempat yang nyaman untuk kita berdua.
+    </p>
+
+    <p>
+      semoga masih ada anniversary-anniversary berikutnya
+      yang bisa kita rayakan bersama. semoga masih banyak
+      cerita indah yang bisa kita buat, banyak tempat yang
+      bisa kita kunjungi, banyak mimpi yang bisa kita wujudkan,
+      dan banyak alasan untuk tetap tersenyum bersama.
+    </p>
+
+    <p>
+      pokoknya, terima kasih sudah menjadi bagian dari
+      tujuh tahun perjalanan aku. aku bersyukur bisa
+      mengenal kamu, menyayangi kamu, dan tumbuh bersama kamu.
+      jangan pernah merasa sendirian ya, sayang.
+      aku ingin kita terus saling mendukung dalam keadaan
+      apa pun.
+    </p>
+
+    <p>
+      happy 7th anniversary, my favorite person!
+      semoga bukan cuma tujuh tahun yang kita rayakan,
+      tapi juga puluhan tahun berikutnya dengan cerita
+      yang jauh lebih indah.
+    </p>
+
+    <p>
+      i love you yesterday, today, tomorrow,
+      and for all the days to come. 💗
+    </p>
+
+    <p style="text-align:center; margin-top:25px;">
+      — dari seseorang yang akan selalu bersyukur
+      karena pernah dan masih memiliki kamu. ♡
+    </p>
+
+  </div>
+
+  <button class="btn" onclick="nextPage(7)">
+    next surprise 💗
+  </button>
+
+</div>
+</section>
+
+<!-- ================= PAGE 7 ================= -->
+
+<section class="page" id="page7">
+<div class="content">
+
+  <img src="icon5.webp" class="character" alt="Karakter lucu">
+
+  <h1>happy 7th anniversary,<br>sayangku! 💗</h1>
+
+  <p>
+    tujuh tahun bukan akhir dari perjalanan kita,
+    melainkan salah satu bagian indah
+    dari cerita yang masih ingin kita lanjutkan.
+  </p>
+
+  <p>
+    semoga kita selalu punya alasan
+    untuk tetap memilih satu sama lain.
+  </p>
+
+  <button class="btn" onclick="nextPage(8)">
+    last one ♡
+  </button>
+
+</div>
+</section>
+
+<!-- ================= PAGE 8 ================= -->
+
+<section class="page" id="page8">
+<div class="content">
+
+  <img src="icon7.webp" class="character" alt="Karakter lucu">
+
+  <h1>i love you,<br>now and always.</h1>
+
+  <p>
+    satu hal yang ingin aku lakukan
+    adalah terus mencintai dan menghargai kamu.
+  </p>
+
+  <p style="font-size:18px;">
+   Devindra Meydilla Hardiana💗
+  </p>
+
+  <button class="btn" onclick="location.reload()">
+    replay ♡
+  </button>
+
+</div>
+</section>
+
+</div>
+</div>
+
+<!-- ================= AUDIO ================= -->
+
+<audio id="music" loop preload="auto">
+  <source src="musik.mp3" type="audio/mpeg">
+  Browser kamu tidak mendukung pemutar audio.
+</audio>
+
+<button
+  class="music-btn"
+  id="musicBtn"
+  onclick="toggleMusic()"
+  aria-label="Putar atau jeda musik">
+  ▶
+</button>
+
+<script>
+
+/* ================= VARIABEL ================= */
+
+let currentPage = 1;
+let password = "";
+
+const correctPassword = "201220";
+
+const music = document.getElementById("music");
+const musicBtn = document.getElementById("musicBtn");
+
+music.volume = 0.7;
+
+/* ================= PINDAH HALAMAN ================= */
+
+function nextPage(page) {
+
+  document.querySelectorAll(".page").forEach(p => {
+    p.classList.remove("active");
+  });
+
+  document.getElementById("page" + page).classList.add("active");
+
+  currentPage = page;
+
+  if (page > 1) {
+    musicBtn.classList.add("show");
+  }
+
+  window.scrollTo(0, 0);
+
+  if (
+    page === 2 ||
+    page === 4 ||
+    page === 5 ||
+    page === 7 ||
+    page === 8
+  ) {
+    createHearts();
+  }
+
+}
+
+/* ================= PASSWORD ================= */
+
+function updatePasswordDisplay() {
+
+  document.getElementById("passDisplay").textContent =
+    "●".repeat(password.length) +
+    "♡".repeat(6 - password.length);
+
+}
+
+function pressKey(num) {
+
+  if (password.length >= 6) return;
+
+  password += num;
+
+  updatePasswordDisplay();
+
+  if (password.length === 6) {
+
+    // Langsung periksa PIN dalam interaksi klik pengguna.
+    checkPassword();
+
+  }
+
+}
+
+function clearPassword() {
+
+  password = "";
+
+  updatePasswordDisplay();
+
+}
+
+function checkPassword() {
+
+  if (password === correctPassword) {
+
+    // PENTING:
+    // Play dipanggil langsung ketika pengguna menekan keypad.
+    // Tidak memakai setTimeout agar browser tidak memblokirnya.
+
+    startMusic();
+
+    nextPage(2);
+
+  } else {
+
+    alert("salahh sayang 😭 coba lagi yaa!");
+
+    clearPassword();
+
+  }
+
+}
+
+/* ================= SISTEM MUSIK ================= */
+
+async function startMusic() {
+
+  try {
+
+    // Jika musik sudah berjalan, jangan mulai ulang.
+    if (!music.paused) {
+      return;
+    }
+
+    music.volume = 0.7;
+
+    await music.play();
+
+    musicBtn.classList.add("show");
+    musicBtn.classList.add("playing");
+
+    musicBtn.innerHTML = "♫";
+
+  } catch (error) {
+
+    console.error("Musik gagal diputar:", error);
+
+    musicBtn.classList.add("show");
+    musicBtn.classList.remove("playing");
+
+    musicBtn.innerHTML = "▶";
+
+  }
+
+}
+
+/* ================= PAUSE MUSIK ================= */
+
+function pauseMusic() {
+
+  music.pause();
+
+  musicBtn.classList.remove("playing");
+
+  musicBtn.innerHTML = "▶";
+
+}
+
+/* ================= TOGGLE MUSIK ================= */
+
+function toggleMusic() {
+
+  if (music.paused) {
+
+    startMusic();
+
+  } else {
+
+    pauseMusic();
+
+  }
+
+}
+
+/* ================= STATUS MUSIK ================= */
+
+music.addEventListener("play", () => {
+
+  musicBtn.classList.add("show");
+  musicBtn.classList.add("playing");
+
+  musicBtn.innerHTML = "♫";
+
+});
+
+music.addEventListener("pause", () => {
+
+  musicBtn.classList.remove("playing");
+
+  musicBtn.innerHTML = "▶";
+
+});
+
+/* ================= ERROR AUDIO ================= */
+
+music.addEventListener("error", () => {
+
+  console.error(
+    "File musik.mp3 tidak ditemukan atau format audio tidak didukung."
+  );
+
+});
+
+/* ================= MUSIK SIAP ================= */
+
+music.addEventListener("canplay", () => {
+
+  console.log("Musik berhasil dimuat dan siap diputar.");
+
+});
+
+/* ================= TOMBOL ISENG ================= */
+
+function tease() {
+
+  document.getElementById("teaseText").textContent =
+    "ishhh, jangan malu-malu sayang 😤 tap yang excited sekarang jugaaa!";
+
+}
+
+/* ================= LOVE BERTERBANGAN ================= */
+
+function createHearts() {
+
+  const hearts = ["💗", "♥︎", "♡", "♡"];
+
+  for (let i = 0; i < 18; i++) {
+
+    setTimeout(() => {
+
+      const heart = document.createElement("div");
+
+      heart.className = "heart";
+
+      heart.textContent =
+        hearts[Math.floor(Math.random() * hearts.length)];
+
+      heart.style.left = (Math.random() * 100) + "vw";
+
+      heart.style.fontSize =
+        (14 + Math.random() * 16) + "px";
+
+      heart.style.animationDuration =
+        (4 + Math.random() * 3) + "s";
+
+      heart.style.animationDelay =
+        (Math.random() * .5) + "s";
+
+      document.body.appendChild(heart);
+
+      setTimeout(() => {
+
+        heart.remove();
+
+      }, 8000);
+
+    }, i * 180);
+
+  }
+
+}
+
+/* ================= LOVE BERULANG ================= */
+
+setInterval(() => {
+
+  if (currentPage > 1) {
+
+    createHearts();
+
+  }
+
+}, 9000);
+
+</script>
+
+</body>
+</html>
